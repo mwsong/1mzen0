@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>melissa wang</title>
+
+        <style>
+            
+            * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+
+            body {
+            background: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+            }
+
+            /* Opening screen */
+            .intro {
+            height: 100vh;
+            height: 100svh;
+            width: 100%;
+            background: white;
+            }
+
+            /* Numbers stay on screen while scrolling */
+            .numbers {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 10;
+            --spread: 72px;
+            }
+
+            .number {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            font-size: clamp(80px, 16vw, 220px);
+            font-weight: 400;
+            line-height: 1;
+            transition: none;
+            }
+
+            .number.zero {
+            transform: translate(calc(-50% - var(--spread)), -50%);
+            }
+
+            .number.one {
+            transform: translate(calc(-50% + var(--spread)), -50%);
+            }
+
+            /* Scroll indicator */
+            .scroll-text {
+            position: absolute;
+            top: calc(50% + clamp(55px, 9vw, 110px));
+            left: 50%;
+            transform: translateX(-50%);
+            color: #999;
+            font-size: 10px;
+            letter-spacing: 3px;
+            font-weight: 400;
+            }
+
+            
+            /* Artwork gallery */
+            .gallery {
+                position: relative;
+                padding: 8vh 9vw 15vh;
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 5vw 3vw;
+                align-items: start;
+                background: white;
+            }
+
+            .art {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .art img {
+                display: block;
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+                user-select: none;
+                -webkit-user-drag: none;
+            }
+
+            /* Medium screens */
+            @media (max-width: 900px) {
+                .gallery {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    padding: 7vh 5vw 12vh;
+                    gap: 4vw;
+                }
+            }
+
+            /* Small screens */
+            @media (max-width: 550px) {
+                .gallery {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    padding: 5vh 4vw 10vh;
+                    gap: 5vw 3vw;
+                }
+            }
+
+
+        </style>
+
+        <body>
+
+            <div class="numbers">
+                <div class="number zero">0</div>
+                <div class="number one">1</div>
+                <div class="scroll-text">scroll</div>
+            </div>
+
+            <section class="intro"></section>
+
+            
+            <section class="gallery">
+
+                <div class="art">
+                    <img src="low-res art/art1.webp" alt="Artwork 1">
+                </div>
+
+                <div class="art">
+                    <img src="low-res art/art2.webp" alt="Artwork 2">
+                </div>
+
+                <div class="art">
+                    <img src="low-res art/art3.webp" alt="Artwork 3">
+                </div>
+
+                <div class="art">
+                    <img src="low-res art/art4.webp" alt="Artwork 4">
+                </div>
+
+                <div class="art">
+                    <img src="low-res art/art5.webp" alt="Artwork 5">
+                </div>
+
+                <div class="art">
+                    <img src="low-res art/art6.webp" alt="Artwork 6">
+                </div>
+
+                <div class="art">
+                    <img src="low-res art/art7.webp" alt="Artwork 7">
+                </div>
+
+            
+            </section>
+
+            <script> 
+                
+                const numbers = document.querySelector('.numbers');
+                const scrollText = document.querySelector('.scroll-text');
+
+                function updateAnimation() {
+                const progress = Math.min(
+                    window.scrollY / window.innerHeight,
+                    1
+                );
+
+                const initialSpread = 72;
+                const finalSpread = window.innerWidth * 0.44;
+
+                const spread =
+                    initialSpread + progress * (finalSpread - initialSpread);
+
+                numbers.style.setProperty('--spread', `${spread}px`);
+
+                scrollText.style.opacity = Math.max(0, 1 - progress * 4);
+                }
+
+                window.addEventListener('scroll', updateAnimation);
+                window.addEventListener('resize', updateAnimation);
+
+                updateAnimation();
+
+
+            </script>
+        </body>
+
+    
+    </head>
+</html>
