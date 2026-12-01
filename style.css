@@ -1,0 +1,283 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* -------------------------
+   NAVIGATION
+------------------------- */
+
+/* NAVIGATION */
+
+.navigation {
+    position: fixed;
+    top: 22px;
+    left: 24px;
+    z-index: 100;
+}
+
+.menu-toggle {
+    display: inline-block;
+    font-size: 23px;
+    font-weight: 300;
+    line-height: 1;
+    cursor: default;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+
+    position: absolute;
+    top: 100%;
+    left: -10px;
+
+    min-width: 150px;
+    padding: 12px 10px;
+
+    background: white;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+/* Keep menu open while hovering over either + or menu */
+
+.navigation:hover .menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.menu a {
+    display: block;
+    padding: 3px 0;
+
+    color: #111;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.menu a:hover {
+    opacity: 0.4;
+}
+
+/* -------------------------
+   ANIMATED LOGO
+------------------------- */
+
+/* ANIMATED 10 */
+
+.logo {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 50;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+
+    transform: translate(-50%, -50%);
+
+    font-size: clamp(55px, 7vw, 105px);
+    font-weight: 400;
+    line-height: 1;
+
+    color: #111;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.logo-one,
+.logo-zero {
+    display: inline-block;
+    transform: translateX(0);
+}
+
+.logo-one {
+    transform: translateX(calc(var(--spread, 0px) * -1));
+}
+
+.logo-zero {
+    transform: translateX(var(--spread, 0px));
+}
+
+.category-page .logo {
+    display: none;
+}
+
+/* -------------------------
+   HOMEPAGE INTRO SPACE
+------------------------- */
+
+.intro-space {
+    height: 100vh;
+    height: 100svh;
+}
+
+/* -------------------------
+   CATEGORY PAGE
+------------------------- */
+
+.category-main {
+    padding: 90px 24px 50px;
+}
+
+.category-heading {
+    margin: 0 0 35px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* -------------------------
+   GALLERY
+------------------------- */
+
+.gallery-section {
+    width: 100%;
+    padding: 30px 24px 70px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    gap: 24px 16px;
+    width: 100%;
+}
+
+/* Each artwork takes up only the space it needs */
+
+.artwork {
+    display: flex;
+    flex: 0 1 auto;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Preserve the original image proportions */
+
+.artwork img {
+    display: block;
+
+    width: auto;
+    height: clamp(110px, 12vw, 150px);
+
+    max-width: calc(100vw - 48px);
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* Captions */
+
+.artwork-caption {
+    margin-top: 7px;
+    font-size: 10px;
+    line-height: 1.35;
+    font-weight: 400;
+    color: #555;
+
+    max-width: 100%;
+}
+
+/* Loading and error messages */
+
+.gallery-status {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* -------------------------
+   MOBILE
+------------------------- */
+
+@media (max-width: 600px) {
+
+    .navigation {
+        top: 17px;
+        left: 18px;
+    }
+
+    .menu-toggle {
+        font-size: 23px;
+    }
+
+    .logo {
+        font-size: clamp(60px, 13vw, 85px);
+    }
+
+    .gallery-section {
+        padding: 20px 14px 50px;
+    }
+
+    .gallery {
+        gap: 20px 12px;
+    }
+
+    .artwork img {
+        height: 110px;
+        max-width: calc(100vw - 28px);
+    }
+
+    .category-main {
+        padding: 75px 14px 40px;
+    }
+}
+
+/* Hide the scrollbar while keeping scrolling functional */
+
+html {
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+.logo {
+    flex-direction: column;
+}
+
+.logo-numbers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+}
+
+.scroll-label {
+    margin-top: 12px;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: #aaa;
+}
+
+.category-page .logo {
+    display: none;
+}
