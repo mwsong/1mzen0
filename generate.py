@@ -104,10 +104,7 @@ for category in CATEGORIES:
         # Convert and resize
         with Image.open(file) as img:
 
-            img.thumbnail(
-                (1400, 1400),
-                Image.Resampling.LANCZOS
-            )
+            img.thumbnail((900, 900), Image.Resampling.LANCZOS)
 
             # Preserve transparency when present
             if "A" in img.getbands():
@@ -115,12 +112,7 @@ for category in CATEGORIES:
             else:
                 img = img.convert("RGB")
 
-            img.save(
-                output_path,
-                "WEBP",
-                quality=78,
-                method=6
-            )
+            img.save(output_path, "WEBP", quality=60, method=6)
 
         # Caption or fallback to filename
         caption = captions.get(

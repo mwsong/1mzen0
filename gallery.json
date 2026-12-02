@@ -43,39 +43,11 @@
             "alt": "IMG 9249"
         },
         {
-            "id": "digital/IMG_9428.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-007.webp",
-            "caption": "IMG 9428",
-            "alt": "IMG 9428"
-        },
-        {
-            "id": "digital/IMG_9429.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-008.webp",
-            "caption": "IMG 9429",
-            "alt": "IMG 9429"
-        },
-        {
-            "id": "digital/IMG_9430.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-009.webp",
-            "caption": "IMG 9430",
-            "alt": "IMG 9430"
-        },
-        {
             "id": "digital/IMG_9467.PNG",
             "category": "digital",
             "src": "low-res%20art/digital/digital-010.webp",
             "caption": "IMG 9467",
             "alt": "IMG 9467"
-        },
-        {
-            "id": "digital/IMG_9468.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-011.webp",
-            "caption": "IMG 9468",
-            "alt": "IMG 9468"
         },
         {
             "id": "digital/IMG_9469.PNG",
@@ -104,27 +76,6 @@
             "src": "low-res%20art/digital/digital-015.webp",
             "caption": "IMG 9472",
             "alt": "IMG 9472"
-        },
-        {
-            "id": "digital/IMG_9473.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-016.webp",
-            "caption": "IMG 9473",
-            "alt": "IMG 9473"
-        },
-        {
-            "id": "digital/IMG_9474.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-017.webp",
-            "caption": "IMG 9474",
-            "alt": "IMG 9474"
-        },
-        {
-            "id": "digital/IMG_9475.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-018.webp",
-            "caption": "IMG 9475",
-            "alt": "IMG 9475"
         },
         {
             "id": "digital/IMG_9476.PNG",
@@ -176,53 +127,11 @@
             "alt": "IMG 9483"
         },
         {
-            "id": "digital/IMG_9484.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-026.webp",
-            "caption": "IMG 9484",
-            "alt": "IMG 9484"
-        },
-        {
             "id": "digital/IMG_9485.PNG",
             "category": "digital",
             "src": "low-res%20art/digital/digital-027.webp",
             "caption": "IMG 9485",
             "alt": "IMG 9485"
-        },
-        {
-            "id": "digital/IMG_9486(1).PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-028.webp",
-            "caption": "IMG 9486(1)",
-            "alt": "IMG 9486(1)"
-        },
-        {
-            "id": "digital/IMG_9486.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-029.webp",
-            "caption": "IMG 9486",
-            "alt": "IMG 9486"
-        },
-        {
-            "id": "digital/IMG_9487.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-030.webp",
-            "caption": "IMG 9487",
-            "alt": "IMG 9487"
-        },
-        {
-            "id": "digital/IMG_9488.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-031.webp",
-            "caption": "IMG 9488",
-            "alt": "IMG 9488"
-        },
-        {
-            "id": "digital/IMG_9489.PNG",
-            "category": "digital",
-            "src": "low-res%20art/digital/digital-032.webp",
-            "caption": "IMG 9489",
-            "alt": "IMG 9489"
         },
         {
             "id": "mixed/FullSizeRender.heic",
@@ -407,13 +316,6 @@
             "alt": "IMG 8668"
         },
         {
-            "id": "photoshop/IMG_8669.PNG",
-            "category": "photoshop",
-            "src": "low-res%20art/photoshop/photoshop-012.webp",
-            "caption": "IMG 8669",
-            "alt": "IMG 8669"
-        },
-        {
             "id": "photoshop/IMG_8670.PNG",
             "category": "photoshop",
             "src": "low-res%20art/photoshop/photoshop-013.webp",
@@ -491,32 +393,11 @@
             "alt": "Untitled 2 2"
         },
         {
-            "id": "photoshop/Untitled-2-3.png",
-            "category": "photoshop",
-            "src": "low-res%20art/photoshop/photoshop-024.webp",
-            "caption": "Untitled 2 3",
-            "alt": "Untitled 2 3"
-        },
-        {
             "id": "photoshop/Untitled-2-`.png",
             "category": "photoshop",
             "src": "low-res%20art/photoshop/photoshop-025.webp",
             "caption": "Untitled 2 `",
             "alt": "Untitled 2 `"
-        },
-        {
-            "id": "photographs/IMG_0810.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-001.webp",
-            "caption": "IMG 0810",
-            "alt": "IMG 0810"
-        },
-        {
-            "id": "photographs/IMG_0811.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-002.webp",
-            "caption": "IMG 0811",
-            "alt": "IMG 0811"
         },
         {
             "id": "photographs/IMG_0812.JPG",
@@ -547,13 +428,6 @@
             "alt": "IMG 2431"
         },
         {
-            "id": "photographs/IMG_2446.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-007.webp",
-            "caption": "IMG 2446",
-            "alt": "IMG 2446"
-        },
-        {
             "id": "photographs/IMG_2600.JPG",
             "category": "photographs",
             "src": "low-res%20art/photographs/photographs-008.webp",
@@ -575,25 +449,11 @@
             "alt": "IMG 3518"
         },
         {
-            "id": "photographs/IMG_3527.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-011.webp",
-            "caption": "IMG 3527",
-            "alt": "IMG 3527"
-        },
-        {
             "id": "photographs/IMG_4287.JPG",
             "category": "photographs",
             "src": "low-res%20art/photographs/photographs-012.webp",
             "caption": "IMG 4287",
             "alt": "IMG 4287"
-        },
-        {
-            "id": "photographs/IMG_4642.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-013.webp",
-            "caption": "IMG 4642",
-            "alt": "IMG 4642"
         },
         {
             "id": "photographs/IMG_5326.JPG",
@@ -603,32 +463,11 @@
             "alt": "IMG 5326"
         },
         {
-            "id": "photographs/IMG_5383.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-015.webp",
-            "caption": "IMG 5383",
-            "alt": "IMG 5383"
-        },
-        {
             "id": "photographs/IMG_5733.JPG",
             "category": "photographs",
             "src": "low-res%20art/photographs/photographs-016.webp",
             "caption": "IMG 5733",
             "alt": "IMG 5733"
-        },
-        {
-            "id": "photographs/IMG_5734.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-017.webp",
-            "caption": "IMG 5734",
-            "alt": "IMG 5734"
-        },
-        {
-            "id": "photographs/IMG_5736(1).JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-018.webp",
-            "caption": "IMG 5736(1)",
-            "alt": "IMG 5736(1)"
         },
         {
             "id": "photographs/IMG_5736.JPG",
@@ -643,13 +482,6 @@
             "src": "low-res%20art/photographs/photographs-020.webp",
             "caption": "IMG 6617(1)",
             "alt": "IMG 6617(1)"
-        },
-        {
-            "id": "photographs/IMG_6617.JPG",
-            "category": "photographs",
-            "src": "low-res%20art/photographs/photographs-021.webp",
-            "caption": "IMG 6617",
-            "alt": "IMG 6617"
         },
         {
             "id": "photographs/IMG_7626.JPG",
@@ -720,27 +552,6 @@
             "src": "low-res%20art/tattoo/tattoo-004.webp",
             "caption": "IMG 4843",
             "alt": "IMG 4843"
-        },
-        {
-            "id": "tattoo/IMG_6082.HEIC",
-            "category": "tattoo",
-            "src": "low-res%20art/tattoo/tattoo-005.webp",
-            "caption": "IMG 6082",
-            "alt": "IMG 6082"
-        },
-        {
-            "id": "tattoo/IMG_7491.HEIC",
-            "category": "tattoo",
-            "src": "low-res%20art/tattoo/tattoo-006.webp",
-            "caption": "IMG 7491",
-            "alt": "IMG 7491"
-        },
-        {
-            "id": "tattoo/IMG_7492.HEIC",
-            "category": "tattoo",
-            "src": "low-res%20art/tattoo/tattoo-007.webp",
-            "caption": "IMG 7492",
-            "alt": "IMG 7492"
         },
         {
             "id": "tattoo/IMG_7493.HEIC",
@@ -839,20 +650,6 @@
             "src": "low-res%20art/traditional/traditional-002.webp",
             "caption": "FullSizeRender",
             "alt": "FullSizeRender"
-        },
-        {
-            "id": "traditional/IMG_6538.HEIC",
-            "category": "traditional",
-            "src": "low-res%20art/traditional/traditional-003.webp",
-            "caption": "IMG 6538",
-            "alt": "IMG 6538"
-        },
-        {
-            "id": "traditional/IMG_6539.HEIC",
-            "category": "traditional",
-            "src": "low-res%20art/traditional/traditional-004.webp",
-            "caption": "IMG 6539",
-            "alt": "IMG 6539"
         },
         {
             "id": "traditional/IMG_9544.heic",
