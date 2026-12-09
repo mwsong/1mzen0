@@ -14,11 +14,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* -------------------------
-   NAVIGATION
-------------------------- */
-
-/* NAVIGATION */
+/*nav*/
 
 .navigation {
     position: fixed;
@@ -57,7 +53,6 @@ body {
     transition: opacity 0.2s ease, visibility 0.2s ease;
 }
 
-/* Keep menu open while hovering over either + or menu */
 
 .navigation:hover .menu {
     opacity: 1;
@@ -78,11 +73,7 @@ body {
     opacity: 0.4;
 }
 
-/* -------------------------
-   ANIMATED LOGO
-------------------------- */
-
-/* ANIMATED 10 */
+/* animated 10 logo at beginning of main webpage*/
 
 .logo {
     position: fixed;
@@ -98,7 +89,7 @@ body {
     transform: translate(-50%, -50%);
 
     font-size: clamp(55px, 7vw, 105px);
-    font-weight: 400;
+    font-weight: 300;
     line-height: 1;
 
     color: #111;
@@ -109,33 +100,30 @@ body {
 .logo-one,
 .logo-zero {
     display: inline-block;
-    transform: translateX(0);
 }
 
 .logo-one {
-    transform: translateX(calc(var(--spread, 0px) * -1));
+    transform:
+        scaleX(0.88)
+        translateX(calc(var(--spread, 0px) * -1));
 }
 
 .logo-zero {
-    transform: translateX(var(--spread, 0px));
+    transform:
+        scaleX(0.88)
+        translateX(var(--spread, 0px));
 }
 
 .category-page .logo {
     display: none;
 }
 
-/* -------------------------
-   HOMEPAGE INTRO SPACE
-------------------------- */
+/*intro space*/
 
 .intro-space {
     height: 100vh;
     height: 100svh;
 }
-
-/* -------------------------
-   CATEGORY PAGE
-------------------------- */
 
 .category-main {
     padding: 90px 24px 50px;
@@ -147,10 +135,7 @@ body {
     font-weight: 400;
 }
 
-/* -------------------------
-   GALLERY
-------------------------- */
-
+/*gallery*/
 .gallery-section {
     width: 100%;
     padding: 30px 24px 70px;
@@ -166,8 +151,6 @@ body {
     width: 100%;
 }
 
-/* Each artwork takes up only the space it needs */
-
 .artwork {
     display: flex;
     flex: 0 1 auto;
@@ -177,8 +160,6 @@ body {
     width: fit-content;
     max-width: 100%;
 }
-
-/* Preserve the original image proportions */
 
 .artwork img {
     display: block;
@@ -192,8 +173,6 @@ body {
     object-position: left center;
 }
 
-/* Captions */
-
 .artwork-caption {
     margin-top: 7px;
     font-size: 10px;
@@ -204,7 +183,6 @@ body {
     max-width: 100%;
 }
 
-/* Loading and error messages */
 
 .gallery-status {
     margin-top: 25px;
@@ -212,9 +190,7 @@ body {
     color: #777;
 }
 
-/* -------------------------
-   MOBILE
-------------------------- */
+/*for mobile... wip*/
 
 @media (max-width: 600px) {
 
@@ -247,9 +223,20 @@ body {
     .category-main {
         padding: 75px 14px 40px;
     }
+
+    .about-section {
+        padding: 0 14px 40px;
+    }
 }
 
-/* Hide the scrollbar while keeping scrolling functional */
+@media (hover: hover) and (pointer: fine) {
+    .gallery.homepage-gallery .artwork img:hover {
+        mix-blend-mode: difference;
+        opacity: 0.82;
+    }
+}
+
+
 
 html {
     scrollbar-width: none;
@@ -280,4 +267,29 @@ html::-webkit-scrollbar {
 
 .category-page .logo {
     display: none;
+}
+
+.about-section{
+    padding: 0 24px 50px;
+}
+
+.about-text {
+    margin: 0;
+    max-width: 400px;
+
+    font-size: 10px;
+    line-height: 1.35;
+    font-weight: 400;
+    color: #555;
+}
+
+
+/*hover gallery effect maybe*/
+.gallery.homepage-gallery .artwork img {
+    transition: opacity 0.25s ease;
+}
+
+.gallery.homepage-gallery .artwork img:hover {
+    mix-blend-mode: difference;
+    opacity: 0.82;
 }

@@ -1,4 +1,4 @@
-
+//all art categories 
 const CATEGORIES = [
     "digital",
     "mixed",
@@ -9,32 +9,30 @@ const CATEGORIES = [
     "crafts"
 ];
 
-// Randomize an array using Fisher-Yates shuffle
-
+//randomize artwork array using Fisher-Yates shuffle
 function shuffle(array) {
     const result = [...array];
 
     for (let i = result.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
+        const j = Math.floor(Math.random() * (i + 1));//gives random index
 
-        [result[i], result[j]] = [result[j], result[i]];
+        [result[i], result[j]] = [result[j], result[i]]; //swapping array elems
     }
 
     return result;
 }
 
-// Create one artwork element
-
+//create html for one piece of artwork <div id="gallery" class="gallery"> is empty
 function createArtwork(artwork) {
-    const container = document.createElement("div");
-    container.className = "artwork";
+    const container = document.createElement("div");//DOM
+    container.className = "artwork";//CSS class
 
     const image = document.createElement("img");
 
     image.src = artwork.src;
-    image.alt = artwork.alt || artwork.caption || "Artwork";
+    image.alt = artwork.alt || artwork.caption; //for captions if i choose to add later
     image.loading = "lazy";
-    image.decoding = "async";
+    image.decoding = "async";//lots of images
 
     const caption = document.createElement("p");
     caption.className = "artwork-caption";
@@ -49,10 +47,9 @@ function createArtwork(artwork) {
     return container;
 }
 
-// Display the artwork
-
+//loads artwork and displays on webpage 
 async function loadGallery() {
-    const gallery = document.getElementById("gallery");
+    const gallery = document.getElementById("gallery"); //gets the html elem
     const status = document.getElementById("gallery-status");
 
     if (!gallery) return;
@@ -69,28 +66,47 @@ async function loadGallery() {
         let artworks = data.artworks || [];
 
         const isCategoryPage = document.body.classList.contains("category-page");
+        gallery.classList.toggle("homepage-gallery", !isCategoryPage);
 
         if (isCategoryPage) {
             const params = new URLSearchParams(window.location.search);
+
             const category = params.get("category");
+            const tag = params.get("tag");
 
             const heading = document.getElementById("category-heading");
 
-            if (!CATEGORIES.includes(category)) {
+            if (category) {
+
+                if (!CATEGORIES.includes(category)) {
+                    if (heading) heading.textContent = "Category not found";
+                    status.textContent = "Please select a category from the menu.";
+                    return;
+                }
+
+                artworks = artworks.filter(
+                    artwork => artwork.category === category
+                );
+
+                if (heading) heading.textContent = category;
+
+            } else if (tag) {
+
+                artworks = artworks.filter(
+                    artwork => artwork.tags?.includes(tag)
+                );
+
+                if (heading) heading.textContent = tag;
+
+            } else {
+
                 if (heading) heading.textContent = "Category not found";
                 status.textContent = "Please select a category from the menu.";
                 return;
-            }
 
-            artworks = artworks.filter(
-                artwork => artwork.category === category
-            );
-
-            if (heading) {
-                heading.textContent = category;
             }
         } else {
-            // Randomize the homepage every time it loads
+            //randomize homepage every time it loads
             artworks = shuffle(artworks);
         }
 
@@ -115,14 +131,11 @@ async function loadGallery() {
         console.error("Gallery loading error:", error);
 
         status.textContent =
-            "Unable to load artwork. Try opening the site using Live Server.";
+            "Unable to load artwork.";
     }
 }
 
-// -------------------------
-// NAVIGATION MENU
-// -------------------------
-
+//all navigation 
 function setupMenu() {
     const navigation = document.querySelector(".navigation");
     const toggle = document.querySelector(".menu-toggle");
@@ -150,10 +163,7 @@ function setupMenu() {
     });
 }
 
-// -------------------------
-// SCROLL ANIMATION FOR 10
-// -------------------------
-
+//scroll func
 function setupLogoAnimation() {
     const logo = document.querySelector(".logo");
 
@@ -175,8 +185,6 @@ function setupLogoAnimation() {
 
     updateLogo();
 }
-
-// Start everything
 
 setupMenu();
 setupLogoAnimation();
