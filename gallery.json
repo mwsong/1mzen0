@@ -33,6 +33,30 @@
             "tags": []
         },
         {
+            "id": "projects/project-one/photo-editor5.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor5.webp",
+            "caption": "photo editor5",
+            "alt": "photo editor5",
+            "tags": []
+        },
+        {
+            "id": "projects/project-one/photo-editor6.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor6.webp",
+            "caption": "photo editor6",
+            "alt": "photo editor6",
+            "tags": []
+        },
+        {
+            "id": "projects/project-one/photo-editor7.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor7.webp",
+            "caption": "photo editor7",
+            "alt": "photo editor7",
+            "tags": []
+        },
+        {
             "id": "digital/IMG_3667.jpg",
             "category": "digital",
             "src": "low-res%20art/digital/digital-001.webp",
