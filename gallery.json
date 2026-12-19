@@ -1,6 +1,38 @@
 {
     "artworks": [
         {
+            "id": "projects/project-one/photo-editor1.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor1.webp",
+            "caption": "photo editor1",
+            "alt": "photo editor1",
+            "tags": []
+        },
+        {
+            "id": "projects/project-one/photo-editor2.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor2.webp",
+            "caption": "photo editor2",
+            "alt": "photo editor2",
+            "tags": []
+        },
+        {
+            "id": "projects/project-one/photo-editor3.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor3.webp",
+            "caption": "photo editor3",
+            "alt": "photo editor3",
+            "tags": []
+        },
+        {
+            "id": "projects/project-one/photo-editor4.png",
+            "category": "general",
+            "src": "low-res%20art/projects/project-one/photo-editor4.webp",
+            "caption": "photo editor4",
+            "alt": "photo editor4",
+            "tags": []
+        },
+        {
             "id": "digital/IMG_3667.jpg",
             "category": "digital",
             "src": "low-res%20art/digital/digital-001.webp",

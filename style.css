@@ -2,11 +2,9 @@
 * {
     box-sizing: border-box;
 }
-
 html {
     scroll-behavior: smooth;
 }
-
 body {
     margin: 0;
     background: #fff;
@@ -15,14 +13,12 @@ body {
 }
 
 /*nav*/
-
 .navigation {
     position: fixed;
     top: 22px;
     left: 24px;
     z-index: 100;
 }
-
 .menu-toggle {
     display: inline-block;
     font-size: 23px;
@@ -30,7 +26,6 @@ body {
     line-height: 1;
     cursor: default;
 }
-
 .menu {
     display: flex;
     flex-direction: column;
@@ -52,14 +47,11 @@ body {
 
     transition: opacity 0.2s ease, visibility 0.2s ease;
 }
-
-
 .navigation:hover .menu {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
 }
-
 .menu a {
     display: block;
     padding: 3px 0;
@@ -68,13 +60,11 @@ body {
     text-decoration: none;
     font-size: 12px;
 }
-
 .menu a:hover {
     opacity: 0.4;
 }
 
 /* animated 10 logo at beginning of main webpage*/
-
 .logo {
     position: fixed;
     top: 50%;
@@ -96,39 +86,32 @@ body {
     white-space: nowrap;
     pointer-events: none;
 }
-
 .logo-one,
 .logo-zero {
     display: inline-block;
 }
-
 .logo-one {
     transform:
         scaleX(0.88)
         translateX(calc(var(--spread, 0px) * -1));
 }
-
 .logo-zero {
     transform:
         scaleX(0.88)
         translateX(var(--spread, 0px));
 }
-
 .category-page .logo {
     display: none;
 }
 
 /*intro space*/
-
 .intro-space {
     height: 100vh;
     height: 100svh;
 }
-
 .category-main {
     padding: 90px 24px 50px;
 }
-
 .category-heading {
     margin: 0 0 35px;
     font-size: 14px;
@@ -140,7 +123,6 @@ body {
     width: 100%;
     padding: 30px 24px 70px;
 }
-
 .gallery {
     display: flex;
     flex-wrap: wrap;
@@ -150,7 +132,6 @@ body {
     gap: 24px 16px;
     width: 100%;
 }
-
 .artwork {
     display: flex;
     flex: 0 1 auto;
@@ -160,7 +141,6 @@ body {
     width: fit-content;
     max-width: 100%;
 }
-
 .artwork img {
     display: block;
 
@@ -172,7 +152,6 @@ body {
     object-fit: contain;
     object-position: left center;
 }
-
 .artwork-caption {
     margin-top: 7px;
     font-size: 10px;
@@ -182,8 +161,6 @@ body {
 
     max-width: 100%;
 }
-
-
 .gallery-status {
     margin-top: 25px;
     font-size: 12px;
@@ -191,7 +168,6 @@ body {
 }
 
 /*for mobile... wip*/
-
 @media (max-width: 600px) {
 
     .navigation {
@@ -228,11 +204,18 @@ body {
         padding: 0 14px 40px;
     }
 }
-
 @media (hover: hover) and (pointer: fine) {
     .gallery.homepage-gallery .artwork img:hover {
         mix-blend-mode: difference;
         opacity: 0.82;
+    }
+}
+@media (max-width: 600px) {
+    .project-content {
+        flex-direction: column;
+    }
+    .project-content img {
+        max-width: 100%;
     }
 }
 
@@ -241,22 +224,18 @@ body {
 html {
     scrollbar-width: none;
 }
-
 html::-webkit-scrollbar {
     display: none;
 }
-
 .logo {
     flex-direction: column;
 }
-
 .logo-numbers {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 0;
 }
-
 .scroll-label {
     margin-top: 12px;
     font-size: 10px;
@@ -264,15 +243,12 @@ html::-webkit-scrollbar {
     letter-spacing: 0.08em;
     color: #aaa;
 }
-
 .category-page .logo {
     display: none;
 }
-
 .about-section{
     padding: 0 24px 50px;
 }
-
 .about-text {
     margin: 0;
     max-width: 400px;
@@ -288,8 +264,25 @@ html::-webkit-scrollbar {
 .gallery.homepage-gallery .artwork img {
     transition: opacity 0.25s ease;
 }
-
 .gallery.homepage-gallery .artwork img:hover {
     mix-blend-mode: difference;
     opacity: 0.82;
+}
+
+
+/*proj layout*/
+.project-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.project-content img {
+    width: 200px;
+    height: auto;
+    flex-shrink: 0;
+    margin-left: 100px;
+}
+.project-content p {
+    flex: 1;
 }

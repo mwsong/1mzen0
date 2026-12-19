@@ -6,19 +6,18 @@ const CATEGORIES = [
     "photographs",
     "tattoo",
     "traditional",
-    "crafts"
+    "crafts",
+    "general"
 ];
 
 //randomize artwork array using Fisher-Yates shuffle
 function shuffle(array) {
     const result = [...array];
-
     for (let i = result.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));//gives random index
 
         [result[i], result[j]] = [result[j], result[i]]; //swapping array elems
     }
-
     return result;
 }
 
@@ -26,20 +25,15 @@ function shuffle(array) {
 function createArtwork(artwork) {
     const container = document.createElement("div");//DOM
     container.className = "artwork";//CSS class
-
     const image = document.createElement("img");
-
     image.src = artwork.src;
     image.alt = artwork.alt || artwork.caption; //for captions if i choose to add later
     image.loading = "lazy";
     image.decoding = "async";//lots of images
-
     const caption = document.createElement("p");
     caption.className = "artwork-caption";
     caption.textContent = artwork.caption || "";
-
     container.appendChild(image);
-
     if (artwork.caption) {
         container.appendChild(caption);
     }
@@ -53,18 +47,15 @@ async function loadGallery() {
     const status = document.getElementById("gallery-status");
 
     if (!gallery) return;
-
     try {
         const response = await fetch("./gallery.json");
 
         if (!response.ok) {
-            throw new Error(`Could not load gallery.json (${response.status})`);
+            throw new Error(`could not load gallery.json (${response.status})`);
         }
 
         const data = await response.json();
-
         let artworks = data.artworks || [];
-
         const isCategoryPage = document.body.classList.contains("category-page");
         gallery.classList.toggle("homepage-gallery", !isCategoryPage);
 
@@ -79,15 +70,13 @@ async function loadGallery() {
             if (category) {
 
                 if (!CATEGORIES.includes(category)) {
-                    if (heading) heading.textContent = "Category not found";
-                    status.textContent = "Please select a category from the menu.";
+                    if (heading) heading.textContent = "category not found";
+                    status.textContent = "select a category from the menu";
                     return;
                 }
-
                 artworks = artworks.filter(
                     artwork => artwork.category === category
                 );
-
                 if (heading) heading.textContent = category;
 
             } else if (tag) {
@@ -100,10 +89,9 @@ async function loadGallery() {
 
             } else {
 
-                if (heading) heading.textContent = "Category not found";
-                status.textContent = "Please select a category from the menu.";
+                if (heading) heading.textContent = "category not found";
+                status.textContent = "select a category from the menu";
                 return;
-
             }
         } else {
             //randomize homepage every time it loads
@@ -111,12 +99,10 @@ async function loadGallery() {
         }
 
         gallery.innerHTML = "";
-
         if (artworks.length === 0) {
-            status.textContent = "No artwork found in this category yet.";
+            status.textContent = "no artwork in this category yet :/";
             return;
         }
-
         const fragment = document.createDocumentFragment();
 
         artworks.forEach(artwork => {
@@ -128,10 +114,10 @@ async function loadGallery() {
         status.textContent = "";
 
     } catch (error) {
-        console.error("Gallery loading error:", error);
+        console.error("gallery loading error:", error);
 
         status.textContent =
-            "Unable to load artwork.";
+            "unable to load artwork.";
     }
 }
 

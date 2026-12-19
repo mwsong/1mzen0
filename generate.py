@@ -47,6 +47,58 @@ DESTINATION.mkdir(exist_ok=True)
 for category in CATEGORIES:
     (DESTINATION / category).mkdir(exist_ok=True)
 
+artworks = []
+
+# process project images
+PROJECT_SOURCE = Path("priv projects")
+PROJECT_DESTINATION = DESTINATION / "projects"
+
+PROJECT_DESTINATION.mkdir(exist_ok=True)
+
+if PROJECT_SOURCE.exists():
+    for project_folder in PROJECT_SOURCE.iterdir():
+        if not project_folder.is_dir():
+            continue
+
+        project_name = project_folder.name
+        output_folder = PROJECT_DESTINATION / project_name
+        output_folder.mkdir(exist_ok=True)
+
+        files = sorted(
+            file for file in project_folder.iterdir()
+            if file.is_file()
+            and file.suffix.lower() in IMAGE_EXTENSIONS
+        )
+        for file in files:
+            output_name = file.stem + ".webp"
+            output_path = output_folder / output_name
+
+            with Image.open(file) as img:
+                img.thumbnail((700, 700), Image.Resampling.LANCZOS)
+                if "A" in img.getbands():
+                    img = img.convert("RGBA")
+                else:
+                    img = img.convert("RGB")
+
+                img.save(output_path, "WEBP", quality=55, method=6)
+
+            image_url = quote(
+                f"low-res art/projects/{project_name}/{output_name}",
+                safe="/-_."
+            )
+            artworks.append({
+                "id": f"projects/{project_name}/{file.name}",
+                "category": "general",
+                "src": image_url,
+                "caption": file.stem.replace("_", " ").replace("-", " "),
+                "alt": file.stem.replace("_", " ").replace("-", " "),
+                "tags": []
+            })
+
+            print(f"Generated project image: {output_path}")
+else:
+    print("No project source folder found.")
+    
 # load previous filename assignments
 if MANIFEST.exists():
     assignments = json.loads(MANIFEST.read_text())
@@ -63,8 +115,6 @@ if TAGS.exists():
     tags_data = json.loads(TAGS.read_text())
 else:
     tags_data = {}
-
-artworks = []
 
 for category in CATEGORIES:
 
